@@ -1,0 +1,6 @@
+{
+  "name": "Atelier",
+  "description": "Personal menswear style director with Style DNA, wardrobe inventory, inspiration studio, lookbook, and Gemini-powered styling advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

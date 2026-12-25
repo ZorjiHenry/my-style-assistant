@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Atelier</string>
+    <string name="brand_wordmark">ATELIER</string>
+    <string name="brand_submark">PERSONAL STYLE DIRECTOR</string>
+    <string name="brand_badge">Private style workspace</string>
+    <string name="hero_eyebrow">A wardrobe with intention</string>
+    <string name="hero_title_line1">Dress with</string>
+    <string name="hero_title_line2">quiet confidence.</string>
+    <string name="hero_subtitle">A personal space to collect references, define your aesthetic, plan outfits and develop a consistent visual identity.</string>
+
+    <string name="nav_overview">Overview</string>
+    <string name="nav_dna">Style DNA</string>
+    <string name="nav_inspiration">Inspire</string>
+    <string name="nav_wardrobe">Wardrobe</string>
+    <string name="nav_lookbook">Lookbook</string>
+    <string name="nav_director">Director</string>
+
+    <string name="local_storage_notice">Your saved references, wardrobe, lookbook, and Style DNA stay private on this device.</string>
+    <string name="ai_firebase_notice">Live AI styling with Gemini requires enabling Firebase in AI Studio. Below is a clearly labeled sample consultation generated locally from your Style DNA and wardrobe.</string>
+</resources>
